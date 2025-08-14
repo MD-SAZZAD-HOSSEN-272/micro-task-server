@@ -1,0 +1,4 @@
+.env
+node_modules
+micro-task-firebase-adminsdk-.json
+.vercel
